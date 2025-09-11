@@ -18,10 +18,8 @@ app = FastAPI(
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:3000",                 # local dev
-        "https://disease-predictor-omega.vercel.app"  # your deployed frontend
-    ],
+    allow_origins=["*"]
+
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
